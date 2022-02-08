@@ -1,5 +1,6 @@
 🚩 Punishments
-1 🚩: Tempmute 🤐 10m<br>
+1 🚩: Tempmute 🤐 10m
+
 2 🚩: Tempmute 🤐 1h
 3 🚩: Tempmute 🤐 6h
 4 🚩: Tempmute 🤐 12h
